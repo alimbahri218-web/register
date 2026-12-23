@@ -1,0 +1,12 @@
+{
+  "name": "alimchat",
+  "description": "ALIM CHAT - Web chat + AI Bot for all phones",
+  "repo": "https://github.com/alimbahri218-web/alim-chat",
+  "owner": {
+    "username": "alimbahri218-web",
+    "email": "alimbahri218@gmail.com"
+  },
+  "record": {
+    "CNAME": "cname.vercel-dns.com"
+  }
+}
